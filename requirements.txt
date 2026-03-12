@@ -1,0 +1,21 @@
+# Scraping
+selenium
+webdriver-manager
+beautifulsoup4
+lxml
+
+# Data
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Statistics
+statsmodels
+scipy
+pygam
